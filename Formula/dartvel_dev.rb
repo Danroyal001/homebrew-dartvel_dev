@@ -21,7 +21,7 @@
 class DartvelDev < Formula
   desc "Batteries-included, AI-native full-stack application platform for Flutter"
   homepage "https://dartvel.dev"
-  version "3.47.21"
+  version "3.47.22"
   license "MIT"
 
   # The release workflow that built macOS binaries cannot run now (GitHub Actions
@@ -31,12 +31,12 @@ class DartvelDev < Formula
 
   on_linux do
     on_arm do
-      url "https://github.com/Danroyal001/dartvel_dev/releases/download/v3.47.21/dartvel-linux-arm64"
-      sha256 "445ab7b9ae4f55781ed7f33027c1470a046420e1fd510271bac3efb0d4090a33"
+      url "https://github.com/Danroyal001/dartvel_dev/releases/download/v3.47.22/dartvel-linux-arm64"
+      sha256 "f854e168eee3d1f7c484dd7a1016a18b4a15e58f5670753706b2c47d24a8cc08"
     end
     on_intel do
-      url "https://github.com/Danroyal001/dartvel_dev/releases/download/v3.47.21/dartvel-linux-amd64"
-      sha256 "aa39011bd9dd6d68d6d3d17b0cf601a60c14890e78cda8f54fc53d6403c73094"
+      url "https://github.com/Danroyal001/dartvel_dev/releases/download/v3.47.22/dartvel-linux-amd64"
+      sha256 "aa2e5b83074ba3858bb3db0dce8e75151e3e91128ccde5f93589a02f9773569b"
     end
   end
 
