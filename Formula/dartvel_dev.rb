@@ -32,7 +32,7 @@ class DartvelDev < Formula
   on_linux do
     on_arm do
       url "https://github.com/Danroyal001/dartvel_dev/releases/download/v3.50.3/dartvel-linux-arm64"
-      sha256 "d7cec3b6a8eff5c1e3304e42f1767a88fa929fcefccae3d1b48d504939abb87f"
+      sha256 "75aa830d283afe5bed3857361c895e8d96e7250432a4e4418a05f196ae71de92"
     end
     on_intel do
       url "https://github.com/Danroyal001/dartvel_dev/releases/download/v3.50.3/dartvel-linux-amd64"
